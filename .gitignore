@@ -1,0 +1,7 @@
+datasets/
+__pycache__/
+*.estado.pth
+*.tmp
+*.info
+salidas/chequeo/
+.venv/

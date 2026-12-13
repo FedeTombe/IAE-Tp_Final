@@ -1,0 +1,13 @@
+modelo,etiqueta,parametros,macs,pico_activaciones_bytes,pico_en,pesos_bytes,acc_float,acc_int8,niveles,compite,score
+bronce.onnx,bronce,110660,6193664,30720,Conv /features/features.1/f/f.0/f.0.0/Conv,145456,0.682,0.6459,Bronce,True,0.09946771428426462
+oro.onnx,oro,35604,1318400,14336,Conv /features/features.1/f/f.1/f.1.0/Conv,54976,0.5704,0.5477,Oro,False,0.03352881683909071
+oro_sinkd.onnx,oro_sinkd,35604,1318400,14336,Conv /features/features.1/f/f.1/f.1.0/Conv,54976,0.5299,0.5163,,False,0.03352881683909071
+plata_b_cle.onnx,plata_b_cle,85652,4369792,21504,Conv /features/features.4/f/f.1/f.1.0/Conv,112192,0.6538,0.6365,Bronce Plata,True,0.07510060862614894
+plata_b.onnx,plata_b,85652,4369792,21504,Conv /features/features.4/f/f.1/f.1.0/Conv,111792,0.6538,0.6178,,False,0.07489479649146547
+plata_b_qat.onnx,plata_b_qat,85652,4369792,21504,Conv /features/features.4/f/f.1/f.1.0/Conv,112192,0.6538,0.6365,Bronce Plata,True,0.07510060862614894
+plata_b_r6.onnx,plata_b_r6,85652,4369792,21504,Conv /features/features.4/f/f.1/f.1.0/Conv,123680,0.6412,0.5986,,False,0.08101153313425793
+plata_b_s1_cle.onnx,plata_b_s1_cle,85652,4369792,21504,Conv /features/features.4/f/f.1/f.1.0/Conv,112192,0.6472,0.6337,Bronce Plata,True,0.07510060862614894
+plata_b_s1.onnx,plata_b_s1,85652,4369792,21504,Conv /features/features.4/f/f.1/f.1.0/Conv,111792,0.6472,0.6082,,False,0.07489479649146547
+plata_cle.onnx,plata_cle,71636,3610752,20480,Conv /features/features.1/f/f.0/f.0.0/Conv,98480,0.6328,0.6176,,False,0.0650274033583454
+plata.onnx,plata,71636,3610752,20480,Conv /features/features.1/f/f.0/f.0.0/Conv,98080,0.6328,0.6135,,False,0.06482159122366193
+plata_sinkd.onnx,plata_sinkd,71636,3610752,20480,Conv /features/features.1/f/f.0/f.0.0/Conv,98080,0.6109,0.0105,,False,0.06482159122366193
