@@ -157,7 +157,6 @@ en el pipeline final:
 | 6 | plata sin KD (label smoothing 0,1, 200 ép.) | 95,8 KB | 20,0 KB | 3,61 M | 61,09 | **1,05** | 0,0648 | ninguno | KD suma +2,2 pts float. En int8 colapsa (ver abajo) |
 | 7 | plata + KD (α 0,9, T 4) | | | | | | | | ver fila 9 |
 | 8 | bronce + KD | | | | | | | | ver fila 12 |
-
 | 9 | plata (ReLU, KD α 0,9 T 4, 300 ép.) | 95,8 KB | 20,0 KB | 3,61 M | 63,28 | 61,35 | 0,0648 | ninguno | Falta capacidad (val estancado desde ép. 140) y la cuantización cuesta 1,9 pts |
 | 10 | plata_b + ReLU6 | 120,8 KB | 21,0 KB | 4,37 M | 64,12 | 59,86 | 0,0810 | ninguno | Más ancho: +0,8 pts float. ReLU6: int8 pierde 4,3 pts y el .espdl crece 13 KB |
 | 11 | **oro** (ReLU, KD α 0,5 T 2, 300 ép.) | 53,7 KB | 14,0 KB | 1,32 M | 57,04 | **54,77** | 0,0335 | **Oro** | Cumple con 2,8 pts de margen; la cuantización cuesta 2,3 pts |
