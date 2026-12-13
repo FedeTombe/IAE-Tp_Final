@@ -1,6 +1,6 @@
 # TP final — Competencia de compresión (CIFAR-100 → ESP32-S3)
 
-IA Embebida — CEIA / CESE — edición a25 — _Integrantes: completar_
+IA Embebida — CEIA / CESE — edición a25 — _Integrantes: Gorosito Pablo y Tombesi Federico
 
 > Todas las métricas salen de `evaluar.py` (ver `resultados.csv` y `salidas/*.eval.json`).
 > Las marcadas como *estimadas* vienen de `presupuesto.py` y sólo se usaron para diseñar.
